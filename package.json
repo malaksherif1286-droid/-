@@ -1,0 +1,19 @@
+{
+  "name": "rawi-epub-reader",
+  "version": "1.0.0",
+  "description": "Rawi \u00b7 \u0631\u0627\u0648\u064a \u2014 English-to-Arabic EPUB Reading & Translation Android App (Optimized for OPPO Reno5)",
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "build:android": "cap sync android && cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
